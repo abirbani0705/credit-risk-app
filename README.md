@@ -6,7 +6,9 @@ Academic ML project following the CRISP-DM methodology: predict whether a loan a
 
 
 
-\*\*Live demo:\*\* https://colab.research.google.com/drive/12frITv\_xBX6AFTYpgMbzBJHtppgUzSCJ#scrollTo=N3xFpCKC6TTr
+\*\*Live demo:\*\* cd C:\\Users\\ASUS-INFOTEC\\Downloads\\credit-risk-app
+
+notepad README.md
 
 
 
